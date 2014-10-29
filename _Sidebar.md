@@ -15,6 +15,7 @@
 
 **素材**  
 [[素材：必要素材一覧]]
+[[素材：確認事項]]
 
 **WIKI編集**  
 [マークダウン記法](https://guides.github.com/features/mastering-markdown/)  
