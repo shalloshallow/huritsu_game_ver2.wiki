@@ -23,4 +23,5 @@
 [githubショートカットキー](http://slumbers99.blogspot.jp/2012/05/github.html)
 
 **その他**  
-[[Q&A, Tips]]
+[[Q&A, Tips]]  
+[[シナリオ書き方/ブランチ操作]]
