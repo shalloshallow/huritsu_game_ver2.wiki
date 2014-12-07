@@ -19,8 +19,8 @@
 [[確認事項|素材：確認事項]]  
   
 **DLファイル**  
-[[DLファイル置き場]]  
-[[議事録]]  
+[[DLファイル置き場|共有：DLファイル置き場]]  
+[[議事録|共有：議事録]]  
   
 **WIKI編集**  
 [マークダウン記法](https://guides.github.com/features/mastering-markdown/)  
