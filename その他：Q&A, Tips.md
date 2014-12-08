@@ -21,7 +21,7 @@ Tips：ミコト 12/8
 
 質問：ミコト 12/8
 * DL用にファイルうｐするときのファイル名書式どうするっけ？
-yyyymmdd_name_filename_verXXにでもする？
+　yyyymmdd_name_filename_verXXにでもする？
 
 そーだよ｀｀｀で囲んだらリスト化されねえしリンク貼れねえじゃん‥‥
 
